@@ -2,7 +2,7 @@
 
 # 👋 Hello World! I'm Navya
 
-<img src="https://raw.githubusercontent.com/abhisheknaiidu/abhisheknaiidu/master/code.gif" width="500" height="320" alt="coding gif"/>
+
 
 </div>
 
